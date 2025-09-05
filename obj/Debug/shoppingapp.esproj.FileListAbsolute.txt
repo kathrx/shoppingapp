@@ -1,0 +1,2 @@
+C:\Users\ptang.TTI\source\repos\mytestAPI\ShoppingApp\obj\Debug\shoppingapp.esproj.CoreCompileInputs.cache
+C:\InteractiveApplications\Training\mytestAPI\ShoppingApp\obj\Debug\shoppingapp.esproj.CoreCompileInputs.cache

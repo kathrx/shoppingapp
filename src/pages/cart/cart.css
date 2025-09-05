@@ -1,0 +1,50 @@
+.cart{
+    place-items: center;
+   
+}
+.cartItem{
+    border-radius: 15px;
+    display: flex;
+    gap: 20px;
+    border: solid 1px grey;
+    margin-bottom: 10px;
+}
+.cartItem img{
+    margin-top: 10px;
+    margin-left: 40px;
+    margin-bottom: 10px;
+    width: 120px;
+    height: 120px;
+}
+.cartItem input{
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top:5px;
+    text-align: center;
+    width: 30px;
+}
+
+.cartItem p{
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.cartItem button{
+    border: solid 1px black;
+    padding:2px 8px 2px 8px;
+}
+.description {
+    margin-right: 40px;
+    margin-bottom:10px;
+}
+
+.checkout{
+    margin-top: 50px;   
+}
+.checkout div{
+    text-align: right;
+}
+.checkout button{
+    margin-right:20px;
+}
+
